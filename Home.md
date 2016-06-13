@@ -5,6 +5,7 @@ This wiki will shows tutorial to crafting REST API with Scalatra from scratch
 Please check your machine have installed following tools
 - JDK (v1.8.x)
 - Scala (v2.11.x)
+- SBT (v0.13.x)
 - Intellij IDE
 
 ## Contents
