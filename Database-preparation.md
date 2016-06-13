@@ -11,3 +11,10 @@
     PRIMARY KEY (`id`)
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
   ```
+1. Add some data for demo
+
+  ```sql
+  INSERT INTO products (`brand`, `name`) VALUES ('Apple', 'iPhone 5');
+  INSERT INTO products (`brand`, `name`) VALUES ('Apple', 'iPhone 6');
+  INSERT INTO products (`brand`, `name`) VALUES ('Apple', 'iPhone 6 Plus');
+  ```
