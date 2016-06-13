@@ -10,10 +10,11 @@ Please check your machine have installed following tools
 
 ## Contents
 1. Initialize project structure
-2. Writing first API
-3. Add JSON support
-4. Add POST route
-5. Add CORS support
-6. Connect to database
-7. Packaging war file
-8. Testing
+1. Writing the first API
+1. Running on web server
+1. Add JSON support
+1. Add POST route
+1. Add CORS support
+1. Connect to database
+1. Packaging war file
+1. Add unit testing
