@@ -6,6 +6,7 @@
     Map("message" -> "success", "data" -> products.asJson)
   }
   ```
+
 1. Modify API to get product by id as following
 
   ```scala
@@ -16,6 +17,7 @@
     Map("message" -> "success", "data" -> product.asJson)
   }
   ```
+
 1. Modify API to create product as following
 
   ```scala
@@ -30,3 +32,18 @@
     Map("message" -> "success", "data" -> product.asJson)
   }
   ```
+
+1. Add table initialize and cleanup in `ScalatraBootstrap.scala`
+
+  ```scala
+  override def init(context: ServletContext): Unit = {
+    Tables.initialize
+    context.mount(new Products, "/products/*")
+  }
+
+  override def destroy(context: ServletContext): Unit = {
+    Tables.cleanup
+  }
+  ```
+
+1. Restart server and test
