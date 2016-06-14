@@ -1,0 +1,32 @@
+1. Modify API to get all products as following
+
+  ```scala
+  get("/") {
+    val products = Product.all
+    Map("message" -> "success", "data" -> products.asJson)
+  }
+  ```
+1. Modify API to get product by id as following
+
+  ```scala
+  get("/:id") {
+    val id = params("id").toLong
+    val product = Product.find(id).get
+
+    Map("message" -> "success", "data" -> product.asJson)
+  }
+  ```
+1. Modify API to create product as following
+
+  ```scala
+  post("/") {
+    val body = parsedBody.extract[Map[String, Any]]
+    val name = body("name").toString
+    val brand = body("brand").toString
+
+    val product = Product(name, brand)
+    product.save()
+
+    Map("message" -> "success", "data" -> product.asJson)
+  }
+  ```
