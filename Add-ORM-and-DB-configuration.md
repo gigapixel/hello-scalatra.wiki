@@ -1,0 +1,19 @@
+# Add ORM and DB configuration
+We used scala-activerecord as ORM for this tutorial, you can see full documentation from [wiki](#)
+
+1. Add following dependencies to build.sbt
+
+  ```scala
+  "mysql" % "mysql-connector-java" % "5.1.39",
+  "com.github.aselab" %% "scala-activerecord" % "0.3.1"
+  ```
+1. Create file `application.conf` in `src/main/resources` with following configure 
+  
+  ```conf
+  dev {
+    driver = "com.mysql.jdbc.Driver"
+    jdbcurl = "jdbc:mysql://localhost:3306/demo"
+    username = "<username>"
+    password = "<password>"
+  }
+  ```
