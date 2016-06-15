@@ -1,4 +1,3 @@
-## Initialize project structure
 1. Open IntelliJ IDEA
 1. Create new SBT project
 1. Add following dependencies to `build.sbt`
