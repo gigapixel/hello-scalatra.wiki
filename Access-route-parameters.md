@@ -13,7 +13,8 @@
     )
   }
   ```
-1. Access with following path `http://localhost:8080/products?limit=3`, you will get 3 items of products
+
+1. Access `http://localhost:8080/products?limit=3`, you will get 3 items of products
 1. Add new route to Product servlet as following
 
   ```scala
@@ -29,4 +30,5 @@
     )
   }
   ```
-1. Access with following path `http://localhost:8080/products/5`, you will get product with specific id
+
+1. Access `http://localhost:8080/products/1`, you will get product with specific id
