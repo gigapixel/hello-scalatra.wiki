@@ -1,3 +1,9 @@
+1. Import models to Products servlet
+  
+  ```scala
+  import demo.models._
+  ```
+
 1. Modify API to get all products as following
 
   ```scala
@@ -18,7 +24,7 @@
   }
   ```
 
-1. Modify API to create product as following
+1. Modify API to create new product as following
 
   ```scala
   post("/") {
@@ -33,7 +39,13 @@
   }
   ```
 
-1. Add table initialize and cleanup in `ScalatraBootstrap.scala`
+1. Import tables mapping to ScalatraBootstrap
+
+  ```scala
+  import demo.models.Tables
+  ```
+
+1. Add tables initialize and cleanup
 
   ```scala
   override def init(context: ServletContext): Unit = {
@@ -45,5 +57,3 @@
     Tables.cleanup
   }
   ```
-
-1. Restart server and test
