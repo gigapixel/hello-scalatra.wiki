@@ -4,6 +4,7 @@
 1. [Run on development server](Run-on-development-server)
 1. [Add JSON support](Add-JSON-support)
 1. [Access route parameters](Access-route-parameters)
+1. [Immediately return with halt and redirect](Immediately-return-with-halt-and-redirect)
 1. [Create POST route](Create-POST-route)
 1. [Enable CORS support](Enable-CORS-support)
 1. [Add logging support](Add-logging-support)
