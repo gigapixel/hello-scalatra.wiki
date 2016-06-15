@@ -1,3 +1,5 @@
+We will add one-to-many relationship for Product and Variant as following
+
 1. Add `hasMany` relationship to Product model as following
 
   ```scala
@@ -40,5 +42,3 @@
     )
   }
   ```
-
-1. Restart server and test
