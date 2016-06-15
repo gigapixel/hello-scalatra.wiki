@@ -20,4 +20,4 @@
 1. [Create collection model and servlet](Create-collection-model-and-servlet)
 1. [Add collection and product relationship](Add-collection-and-product-relationship)
 1. [Add collection hierarchy relationship](Add-collection-hierarchy-relationship)
-
+1. [Finalize collection API](Finalize-collection-API)
