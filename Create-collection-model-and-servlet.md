@@ -76,5 +76,3 @@
   ```scala
   context.mount(new Collections, "/collections/*")
   ```
-
-1. Restart server and test
