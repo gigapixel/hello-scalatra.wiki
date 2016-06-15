@@ -10,5 +10,13 @@
 1. [Package to war file](Package-to-war-file)
 
 ## Part 2
-Comming soon...
+1. [Database preparation](Database-preparation)
+1. [Add ORM and DB configuration](Add-ORM-and-DB-configuration)
+1. [Create model and tables mapping](Create-model-and-tables-mapping)
+1. [Using model in servlet](Using-model-in-servlet)
+1. [Create variant model and servlet](Create-variant-model-and-servlet)
+1. [Add product and variant relationship](Add-product-and-variant-relationship)
+1. [Create collection model and servlet](Create-collection-model-and-servlet)
+1. [Add collection and product relationship](Add-collection-and-product-relationship)
+1. [Add collection hierarchy relationship](Add-collection-hierarchy-relationship)
 
