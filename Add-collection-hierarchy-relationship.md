@@ -32,3 +32,21 @@
     )
   }
   ```
+
+1. Add API to create child collection as following
+
+  ```scala
+  post("/:id/children") {
+    val id = params("id").toLong
+    val body = parsedBody.extract[Map[String, Any]]
+
+    val collection = Collection.find(id).get
+    collection.children << Collection(body("name").toString)
+    collection.save
+
+    Map(
+      "message" -> "success",
+      "data" -> (collection.toMap + ("children" -> collection.children.asJson))
+    )
+  }
+  ```
