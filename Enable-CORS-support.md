@@ -1,4 +1,3 @@
-# Enable CORS support
 1. Add following import package
 
   ```scala
