@@ -1,5 +1,4 @@
-# Running on web server
-To start our API on dev server we need to add `xsbt-web-plugin` to our project
+To start our API on development server we need to add `xsbt-web-plugin` to our project
 
 1. Add following line to `project/plugins.sbt` 
   ```sbt
