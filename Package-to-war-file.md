@@ -1,4 +1,3 @@
-# Packaging a war file
 - To package your app to war file, run following sbt command
 
   ```
