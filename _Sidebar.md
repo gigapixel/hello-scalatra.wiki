@@ -6,6 +6,7 @@
 1. [Access route parameters](Access-route-parameters)
 1. [Create POST route](Create-POST-route)
 1. [Enable CORS support](Enable-CORS-support)
+1. [Add logging support](Add-logging-support)
 1. [Package to war file](Package-to-war-file)
 
 ## Part 2
