@@ -1,4 +1,3 @@
-# Add POST route
 1. Add new POST route to Products servlet as following
 
   ```scala
