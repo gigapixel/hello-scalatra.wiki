@@ -79,5 +79,3 @@
     )
   }
   ```
-
-1. Restart server and test
