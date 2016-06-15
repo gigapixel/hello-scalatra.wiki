@@ -1,4 +1,3 @@
-# Writing the first API
 1. Add new package `demo.servlets` to `src/main/scala`
 1. Create file `Products.scala` and add following code
   ```scala
