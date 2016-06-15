@@ -1,4 +1,4 @@
-To start our API on development server we need to add `xsbt-web-plugin` to our project
+To start our API on development server we need to add [xsbt-web-plugin](https://github.com/earldouglas/xsbt-web-plugin) to our project
 
 1. Add following line to `project/plugins.sbt` 
   ```sbt
@@ -19,4 +19,12 @@ To start our API on development server we need to add `xsbt-web-plugin` to our p
 1. To stop server use following command
   ```
   > tomcat:stop
+  ```
+
+1. The plugin run Tomcat v7.0.34.1 by default. To use a different version, add following line in `build.sbt`
+
+  ```sbt
+  containerLibs in Tomcat := Seq(
+    "com.github.jsimone" % "webapp-runner" % "8.0.33.0" intransitive()
+  )
   ```
