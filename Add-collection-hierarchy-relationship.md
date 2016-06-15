@@ -1,4 +1,4 @@
-1. Add `hasMany` association to collection model
+1. Add `hasMany` and `belongsTo` association to collection model
 
   ```scala
   case class Collection(name: String) extends ActiveRecord {
@@ -32,5 +32,3 @@
     )
   }
   ```
-
-1. Restart server and test
