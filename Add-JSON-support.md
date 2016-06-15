@@ -1,4 +1,3 @@
-# Add JSON support
 1. Add following dependencies to `build.sbt`
 
   ```sbt
