@@ -28,5 +28,5 @@
 1. We can cleanup package and deploy in one step as following
 
   ```sh
-  > clean package deploy
+  > ;clean ;package ;deploy
   ```
