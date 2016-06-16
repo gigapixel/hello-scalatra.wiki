@@ -24,10 +24,10 @@
       - database
   ```
 
-1. Restart containers to build up the database
+1. Rebuild containers to build up the database
 
   ```sh
-  docker-compose restart
+  docker-compose up -d
   ```
 
 1. Connect to database and run following SQL to create products table
