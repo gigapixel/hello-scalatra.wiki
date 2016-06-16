@@ -49,6 +49,7 @@
 
   ```scala
   override def init(context: ServletContext): Unit = {
+    System.setProperty("run.mode", "docker")
     Tables.initialize
     context.mount(new Products, "/products/*")
   }
