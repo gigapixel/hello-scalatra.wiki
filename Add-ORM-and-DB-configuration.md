@@ -12,8 +12,8 @@ We used scala-activerecord as ORM for this tutorial, you can see full documentat
   ```conf
   dev {
     driver = "com.mysql.jdbc.Driver"
-    jdbcurl = "jdbc:mysql://localhost:3306/demo"
-    username = "<username>"
-    password = "<password>"
+    jdbcurl = "jdbc:mysql://192.168.99.100:3306/sandbox"
+    username = "root"
+    password = "1q2w3e4r"
   }
   ```
