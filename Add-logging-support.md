@@ -7,6 +7,21 @@ We will use [Logback](http://logback.qos.ch) and [scala-logging](https://github.
   "com.typesafe.scala-logging" %% "scala-logging" % "3.4.0",
   ```
 
+1. Create file `logback.xml` in `src/main/resources` as following
+
+  ```xml
+  <configuration>
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+      <encoder>
+        <pattern>%highlight(%level:) %cyan(%logger) - %msg %n</pattern>
+      </encoder>
+    </appender>
+    <root level="DEBUG">
+      <appender-ref ref="STDOUT"/>
+    </root>
+  </configuration>
+  ```
+
 1. Import `LazyLogging` to Product servlet
 
   ```scala
