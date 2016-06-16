@@ -16,7 +16,7 @@ We will use [Logback](http://logback.qos.ch) and [scala-logging](https://github.
         <pattern>%highlight(%level:) %cyan(%logger) - %msg %n</pattern>
       </encoder>
     </appender>
-    <root level="DEBUG">
+    <root level="INFO">
       <appender-ref ref="STDOUT"/>
     </root>
   </configuration>
