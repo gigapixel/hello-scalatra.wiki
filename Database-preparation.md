@@ -1,7 +1,36 @@
 # Database preparation
-1. Start MySQL
-1. Create new database named `demo`
-1. Run following SQL to create products table
+1. Add following config to `docker-compose.yml`
+  
+  ```yml
+  database:
+    image: mysql:5.7.12
+    container_name: demo-db
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: 1q2w3e4r
+      MYSQL_DATABASE: sandbox
+  ```
+
+1. Update server config to link with database
+
+  ```yml
+  server:
+    image: tomcat:8.0.33-jre8
+    container_name: demo-api
+    ports:
+      - "8080:8080"
+    links:
+      - database
+  ```
+
+1. Restart containers to build up the database
+
+  ```sh
+  docker-compose restart
+  ```
+
+1. Connect to database and run following SQL to create products table
 
   ```sql
   CREATE TABLE `products` (
@@ -11,6 +40,7 @@
     PRIMARY KEY (`id`)
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
   ```
+
 1. Add some data for demo
 
   ```sql
