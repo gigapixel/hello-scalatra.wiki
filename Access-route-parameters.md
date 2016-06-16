@@ -19,7 +19,7 @@
 
   ```scala
   get("/:id") {
-    val id = params("limit").toInt
+    val id = params("id").toInt
     Map(
       "message" -> "success",
       "data" -> Map(
