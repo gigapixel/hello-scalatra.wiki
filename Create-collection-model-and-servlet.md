@@ -3,7 +3,7 @@
   ```sql
   CREATE TABLE `collections` (
     `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
-    `name` varchar(255) NOT NULL DEFAULT '',
+    `name` varchar(255) NOT NULL,
     `parent_id` bigint(20) DEFAULT NULL,
     PRIMARY KEY (`id`)
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
