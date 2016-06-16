@@ -18,6 +18,6 @@
 1. [Create variant model and servlet](Create-variant-model-and-servlet)
 1. [Add product and variant relationship](Add-product-and-variant-relationship)
 1. [Create collection model and servlet](Create-collection-model-and-servlet)
-1. [Add collection and product relationship](Add-collection-and-product-relationship)
+1. [Add collection and variant relationship](Add-collection-and-variant-relationship)
 1. [Add collection hierarchy relationship](Add-collection-hierarchy-relationship)
 1. [Finalize collection API](Finalize-collection-API)
