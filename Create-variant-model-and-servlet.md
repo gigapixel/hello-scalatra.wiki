@@ -3,8 +3,8 @@
   ```sql
   CREATE TABLE `variants` (
     `id` bigint(20) NOT NULL AUTO_INCREMENT,
-    `color` longtext NOT NULL,
-    `size` longtext NOT NULL,
+    `color` varchar(255) NOT NULL,
+    `size` varchar(255) NOT NULL,
     `product_id` bigint(20) NOT NULL DEFAULT '0',
     PRIMARY KEY (`id`)
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
