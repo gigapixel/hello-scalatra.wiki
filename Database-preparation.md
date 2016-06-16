@@ -6,8 +6,8 @@
   ```sql
   CREATE TABLE `products` (
     `id` bigint(20) NOT NULL AUTO_INCREMENT,
-    `brand` varchar(255) NOT NULL DEFAULT '',
-    `name` varchar(255) NOT NULL DEFAULT '',
+    `brand` varchar(255) NOT NULL,
+    `name` varchar(255) NOT NULL,
     PRIMARY KEY (`id`)
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
   ```
