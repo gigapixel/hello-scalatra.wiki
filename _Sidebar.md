@@ -9,6 +9,7 @@
 1. [Enable CORS support](Enable-CORS-support)
 1. [Add logging support](Add-logging-support)
 1. [Package to war file](Package-to-war-file)
+1. [Deploy to Tomcat](Deploy-to-Tomcat)
 
 ## Part 2
 1. [Database preparation](Database-preparation)
