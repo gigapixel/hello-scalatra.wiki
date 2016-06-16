@@ -28,12 +28,6 @@ In this tutorial we will use [Docker](https://www.docker.com) to build sandbox e
   docker-compose up -d
   ```
 
-1. Deployment just copy war file to tomcat webapps directory
-
-  ```sh
-  docker cp target/scala-2.11/<filename>.war demo-api:/usr/local/tomcat/webapps/ROOT.war
-  ```
-
 1. To stop containers use following command
 
   ```sh
