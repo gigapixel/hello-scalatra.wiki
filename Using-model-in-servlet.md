@@ -39,17 +39,22 @@
   }
   ```
 
-1. Import tables mapping to ScalatraBootstrap
+1. Import tables mapping to ScalatraBootstrap file
 
   ```scala
   import demo.models.Tables
+  ```
+
+1. Set `run.mode` property in ScalatraBootstrap class
+
+  ```scala
+  System.setProperty("run.mode", "docker")
   ```
 
 1. Add tables initialize and cleanup
 
   ```scala
   override def init(context: ServletContext): Unit = {
-    System.setProperty("run.mode", "docker")
     Tables.initialize
     context.mount(new Products, "/products/*")
   }
