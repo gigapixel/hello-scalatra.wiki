@@ -13,8 +13,8 @@
 
   ```sql
   INSERT INTO `collections` (parent_id, NAME) VALUES (NULL, 'root');
-  INSERT INTO `collections` (parent_id, NAME) VALUES (1, 'Mobiles');
-  INSERT INTO `collections` (parent_id, NAME) VALUES (1, 'Tablets');
+  INSERT INTO `collections` (parent_id, NAME) VALUES (1, 'Dark Tone');
+  INSERT INTO `collections` (parent_id, NAME) VALUES (1, 'Light Tone');
   ```
 
 1. Create file `Collection.scala` in `demo.models`
