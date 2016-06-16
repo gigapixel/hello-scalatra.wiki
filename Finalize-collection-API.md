@@ -1,36 +1,36 @@
-1. Add API to delete specific product from collection
+1. Add API to delete specific variant from collection
 
   ```scala
-  delete("/:cid/products/:pid") {
-    val pid = params("pid").toLong
+  delete("/:cid/variants") {
     val cid = params("cid").toLong
 
-    val product = Product.find(pid).get
     val collection = Collection.find(cid).get
-
-    collection.products.remove(product)
+    collection.variants.removeAll()
     collection.save
 
     Map(
       "message" -> "success",
-      "data" -> (collection.toMap + ("products" -> collection.products.asJson))
+      "data" -> (collection.toMap + ("variants" -> collection.variants.asJson))
     )
   }
   ``` 
 
-1. Add API to delete all products from collection
+1. Add API to delete all variants from collection
 
   ```scala
-  delete("/:cid/products") {
+  delete("/:cid/variants/:vid") {
+    val vid = params("vid").toLong
     val cid = params("cid").toLong
 
+    val variant = Variant.find(vid).get
     val collection = Collection.find(cid).get
-    collection.products.removeAll()
+
+    collection.variants.remove(variant)
     collection.save
 
     Map(
       "message" -> "success",
-      "data" -> (collection.toMap + ("products" -> collection.products.asJson))
+      "data" -> (collection.toMap + ("variants" -> collection.variants.asJson))
     )
   }
   ```
