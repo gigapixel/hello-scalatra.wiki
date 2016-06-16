@@ -13,8 +13,10 @@
 1. Add some data for demo
 
   ```sql
-  INSERT INTO `variants` (product_id, color, size) VALUES (1, 'Gold', '16GB');
-  INSERT INTO `variants` (product_id, color, size) VALUES (1, 'Rose Gold', '16GB');
+  INSERT INTO `variants` (product_id, size, color) VALUES (1, '16GB', 'Gold');
+  INSERT INTO `variants` (product_id, size, color) VALUES (1, '16GB', 'Rose Gold');
+  INSERT INTO `variants` (product_id, size, color) VALUES (1, '16GB', 'Silver');
+  INSERT INTO `variants` (product_id, size, color) VALUES (1, '16GB', 'Space Grey');
   ```
 
 1. Create file `Variant.scala` in `demo.models`
