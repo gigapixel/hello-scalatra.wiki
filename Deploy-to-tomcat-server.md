@@ -19,8 +19,14 @@
   }
   ```
 
-1. Then we can deploy by run sbt task
+1. Then we can deploy by run sbt task as following
 
   ```sh
   > deploy
+  ```
+
+1. We can cleanup package and deploy in one step as following
+
+  ```sh
+  > clean package deploy
   ```
