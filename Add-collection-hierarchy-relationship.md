@@ -25,7 +25,7 @@
       "message" -> "success",
       "data" -> (
         collection.toMap
-        + ("product" -> collection.products.asJson)
+        + ("variants" -> collection.variants.asJson)
         + ("parent" -> parent)
         + ("children" -> collection.children.asJson)
       )
