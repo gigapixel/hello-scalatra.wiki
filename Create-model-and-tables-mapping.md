@@ -1,5 +1,5 @@
-1. Add new package `demo.model` to project
-1. Create file `Product.scala` in `demo.model`
+1. Add new package `demo.models` to project
+1. Create file `Product.scala` in `demo.models`
 1. Create Product model with following code
 
   ```scala
