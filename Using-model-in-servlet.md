@@ -2,6 +2,7 @@
   
   ```scala
   import demo.models._
+  import com.github.aselab.activerecord.dsl._
   ```
 
 1. Modify API to get all products as following
