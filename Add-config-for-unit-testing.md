@@ -16,3 +16,9 @@ We will use [ScalaTest](http://www.scalatest.org) and [H2](http://www.h2database
     jdbcurl = "jdbc:h2:mem:test"
   }
   ```
+
+1. Disable parallel execution in build.sbt (for prevent tests to use shared resources at the same time e.g. db, mock)
+
+  ```sbt
+  parallelExecution in Test := false
+  ```
