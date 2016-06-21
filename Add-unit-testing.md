@@ -1,4 +1,4 @@
-We will use [ScalaTest] and [H2] for our testing
+We will use [ScalaTest](http://www.scalatest.org) and [H2](http://www.h2database.com) for our unit testing
 
 1. Add following dependencies to build.sbt
 
