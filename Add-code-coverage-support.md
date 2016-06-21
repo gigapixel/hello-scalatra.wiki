@@ -6,16 +6,10 @@ We will use [scoverage](https://github.com/scoverage/sbt-scoverage) to generate 
   addSbtPlugin("org.scoverage" % "sbt-scoverage" % "1.3.5")
   ```
 
-1. Enable code coverage support in build.sbt
-
-  ```sbt
-  coverageEnabled := true
-  ```
-
-1. Run unit test
+1. Run unit test with coverage
 
   ```sh
-  > ;clean ;test
+  > ;clean ;coverage ;test
   ```
 
 1. Generate code coverage report with following command
@@ -41,5 +35,5 @@ We will use [scoverage](https://github.com/scoverage/sbt-scoverage) to generate 
 1. We can run test and generate report at one line as following
 
   ```sh
-  > ;clean ;test ;report
+  > ;clean ;coverage ;test ;report
   ```
