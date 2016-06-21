@@ -29,3 +29,4 @@
 1. [Model testing](Model-testing)
 1. [Servlet testing](Servlet-testing)
 1. [Add code coverage support](Add-code-coverage-support)
+1. [Mocking unpredictable dependency](Mocking-unpredictable-dependency)
