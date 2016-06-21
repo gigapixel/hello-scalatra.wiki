@@ -25,3 +25,21 @@ We will use [scoverage](https://github.com/scoverage/sbt-scoverage) to generate 
   ```
 
 1. Code coverage report will create in `target/scoverage-report/index.html`
+1. We can exclude some packages from code coverage by config in build.sbt
+
+  ```sbt
+  coverageExcludedPackages := "<empty>;"
+  ``` 
+
+1. Add task for alias `coverageReport` task in build.sbt
+
+  ```sbt
+  lazy val report = taskKey[Unit]("report")
+  report <<= coverageReport
+  ``` 
+
+1. We can run test and generate report at one line as following
+
+  ```sh
+  > ;clean ;test ;report
+  ```
