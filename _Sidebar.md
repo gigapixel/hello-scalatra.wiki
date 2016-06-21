@@ -25,5 +25,7 @@
 1. [Finalize collection API](Finalize-collection-API)
 
 ## Part 3
-1. [Add unit testing](Add-unit-testing)
+1. [Add config for unit testing](Add-config-for-unit-testing)
+1. [Model testing](Model-testing)
+1. [Servlet testing](Servlet-testing)
 1. [Add code coverage support](Add-code-coverage-support)
