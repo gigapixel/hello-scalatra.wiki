@@ -23,3 +23,7 @@
 1. [Add collection and variant relationship](Add-collection-and-variant-relationship)
 1. [Add collection hierarchy relationship](Add-collection-hierarchy-relationship)
 1. [Finalize collection API](Finalize-collection-API)
+
+## Part 3
+1. [Add unit testing](Add-unit-testing)
+1. [Add code coverage support](Add-code-coverage-support)
